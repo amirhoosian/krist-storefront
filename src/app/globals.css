@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Core palette tokens from the Color Setup reference. */
+  --color-primary-100: #a29fa9;
+  --color-primary-200: #8d8a94;
+  --color-primary-300: #77757c;
+  --color-primary-400: #575360;
+  --color-primary-500: #131118;
+  --color-primary-600: #14111c;
+  --color-primary-700: #14111c;
+  --color-primary-800: #14111c;
+  --color-primary-900: #14111c;
+
+  --color-secondary-100: #e1f1bc;
+  --color-secondary-200: #cee993;
+  --color-secondary-300: #bcde6b;
+  --color-secondary-400: #afd751;
+  --color-secondary-500: #a3d139;
+  --color-secondary-600: #97bd33;
+  --color-secondary-700: #88a52a;
+  --color-secondary-800: #798d21;
+  --color-secondary-900: #626615;
+
+  --color-tertiary-100: #f0b0d9;
+  --color-tertiary-200: #e67bc2;
+  --color-tertiary-300: #d846ab;
+  --color-tertiary-400: #cd0d9b;
+  --color-tertiary-500: #b21589;
+  --color-tertiary-600: #af0a87;
+  --color-tertiary-700: #9b0982;
+  --color-tertiary-800: #8a087c;
+  --color-tertiary-900: #6c0772;
+
+  --color-dark-500: #131118;
+  --color-dark-90: #2b292f;
+  --color-dark-80: #424146;
+  --color-dark-20: #d0cfd1;
+  --color-dark-10: #e7e7e8;
+  --color-dark-5: #f3f3f3;
+
+  --color-gray-500: #a4a1aa;
+  --color-gray-90: #adaab3;
+  --color-gray-80: #b6b4bb;
+  --color-gray-20: #edecee;
+  --color-gray-10: #f6f6f6;
+  --color-gray-5: #fafafb;
+
+  --color-light-500: #d9e1e1;
+  --color-light-90: #dde4e4;
+  --color-light-80: #e1e7e7;
+  --color-light-20: #f7f9f9;
+  --color-light-10: #fbfcfc;
+  --color-light-5: #fdfdfd;
+
+  --color-white-500: #ffffff;
+  --color-white-90: #fefefe;
+  --color-white-80: #fcfcfc;
+  --color-white-20: #f5f5f5;
+  --color-white-10: #f3f3f3;
+  --color-white-5: #f3f3f3;
+  --color-neutral-500: #f2f0f1;
+  --color-neutral-90: #e7e4e5;
+  --color-neutral-80: #d8d4d6;
+  --color-neutral-20: #6e686c;
+  --color-neutral-10: #3c373b;
+  --color-neutral-5: #1d1a1c;
+
+  --color-option-1: #30be82;
+  --color-option-2: #30beb6;
+  --color-option-3: #5d30be;
+  --color-option-4: #304fbe;
+  --color-options-1: var(--color-option-1);
+  --color-options-2: var(--color-option-2);
+  --color-options-3: var(--color-option-3);
+  --color-options-4: var(--color-option-4);
+
+  --color-gradient-1: linear-gradient(135deg, #7bbd3f 0%, #3aa8ac 100%);
+  --color-gradient-2: linear-gradient(135deg, #30b0b8 0%, #3075bd 100%);
+  --color-gradient-3: linear-gradient(135deg, #6d30be 0%, #a830be 100%);
+  --gradient-1: var(--color-gradient-1);
+  --gradient-2: var(--color-gradient-2);
+  --gradient-3: var(--color-gradient-3);
+
+  /* Semantic aliases for new work. Legacy aliases below retain the storefront palette. */
+  --color-primary: var(--color-primary-500);
+  --color-secondary: var(--color-secondary-500);
+  --color-tertiary: var(--color-tertiary-500);
+  --color-background: var(--color-light-500);
+  --color-surface: var(--color-white-500);
+  --color-surface-muted: var(--color-light-80);
+  --color-text: var(--color-dark-500);
+  --color-text-muted: var(--color-gray-500);
+  --color-border: var(--color-gray-20);
+  --color-focus: var(--color-tertiary-500);
+  --color-success: var(--color-secondary-500);
+  --color-danger: var(--color-tertiary-500);
+  --color-on-dark: var(--color-white-500);
+  --color-on-light: var(--color-dark-500);
+
+  /* Compatibility aliases used by the current storefront styles. */
+  --color-ink: var(--color-primary-500);
+  --color-paper: var(--color-white-500);
+  --color-muted: var(--color-gray-500);
+  --color-pine: var(--color-primary-600);
+  --color-coral: var(--color-tertiary-500);
+  --color-sun: var(--color-secondary-500);
+  --color-line: var(--color-gray-20);
+}
