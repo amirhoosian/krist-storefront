@@ -40,6 +40,7 @@ Krist is an active work in progress. The items below are intentional gaps or unv
 
 - No automated tests or coverage reporting.
 - No automated dependency, secret, or vulnerability scanning in CI.
+- The CI workflow is configured, but its first GitHub Actions run was blocked before job start by the account's billing/spending limit and remains unverified.
 - `npm audit` reports 8 advisories (1 critical, 4 high, 3 moderate), including 2 runtime advisories in Next.js 14.2.35 and its bundled PostCSS. The offered fix is a breaking Next.js 16 upgrade and has not been applied.
 - No browser, accessibility, visual regression, or performance testing.
 - Lint uses a small custom flat configuration and does not include the full Next.js ESLint rule set.

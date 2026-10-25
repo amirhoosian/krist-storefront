@@ -12,7 +12,11 @@ npm run typecheck
 npm run build
 ```
 
-A manual or HTTP smoke check of the implemented routes is also required. CI runs the three commands above but does not run browser tests.
+A manual or HTTP smoke check of the implemented routes is also required. The committed CI workflow runs the three commands above when GitHub Actions is available; it does not run browser tests.
+
+## CI status
+
+The CI workflow was accepted by GitHub on the initial push, but the job was not started. GitHub reported that recent account payments failed or the Actions spending limit must be increased. No workflow step executed, so CI is configured but unverified in this environment.
 
 ## Verified results
 

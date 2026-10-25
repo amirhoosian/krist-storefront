@@ -192,7 +192,7 @@ On 2026-10-25, all three commands completed successfully in this working tree, a
 
 There are no automated unit, component, accessibility, or end-to-end tests. The build and manual smoke check are the current verification baseline. See [docs/TESTING.md](docs/TESTING.md).
 
-A GitHub Actions workflow runs `npm ci`, lint, typecheck, and build for pushes and pull requests targeting `main`.
+A GitHub Actions workflow is configured to run `npm ci`, lint, typecheck, and build for pushes and pull requests targeting `main`. It requires available GitHub Actions minutes; see [docs/TESTING.md](docs/TESTING.md) for the current verification status.
 
 ## Security
 
